@@ -1,0 +1,131 @@
+{
+  "series": "ลึกลับใต้ทะเล",
+  "title": "บ้านหลังสุดท้ายของวาฬ",
+  "profile": "H",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "duration": 60,
+  "scenes": [
+    {
+      "duration": 6,
+      "caption": "ตอนที่ยานสำรวจลอยผ่านพื้นทะเล นักวิทยาศาสตร์เห็นแนวโค้งสีขาว",
+      "headline": "เส้นโค้งในความมืด",
+      "src": "assets/ribs.mp4",
+      "startAt": 0,
+      "credit": "NOAA  •  อ่าวเม็กซิโก  2003",
+      "focus": 0.52,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "พอไฟส่องไปถึงอีกด้าน ก็เห็นแนวโค้งแบบเดียวกันเรียงต่อไปอีก",
+      "headline": "เรียงกันเป็นแนว",
+      "src": "assets/ribs.mp4",
+      "startAt": 6,
+      "credit": "NOAA  •  อ่าวเม็กซิโก  2003",
+      "focus": 0.52,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "contain"
+    },
+    {
+      "duration": 6,
+      "caption": "ภาพนี้บันทึกไว้ในอ่าวเม็กซิโก เมื่อปีสองพันสาม",
+      "headline": "อ่าวเม็กซิโก ปี 2003",
+      "src": "assets/ribs.mp4",
+      "startAt": 12,
+      "credit": "NOAA  •  อ่าวเม็กซิโก  2003",
+      "focus": 0.52,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "contain"
+    },
+    {
+      "duration": 6,
+      "caption": "สิ่งที่วางเรียงอยู่ตรงหน้า คือซี่โครงของวาฬที่จมลงมาถึงก้นทะเล",
+      "headline": "ซี่โครงของวาฬ",
+      "src": "assets/ribs.mp4",
+      "startAt": 18,
+      "credit": "NOAA  •  อ่าวเม็กซิโก  2003",
+      "focus": 0.52,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "แต่เรื่องของวาฬตัวหนึ่ง อาจยังไม่จบลงในวันที่มันตาย",
+      "headline": "หลังความตาย",
+      "src": "assets/davidson-whale-wide.jpg",
+      "startAt": 0,
+      "credit": "ภาพต่างเหตุการณ์   •   OET / NOAA   2019",
+      "focus": 0.5,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "เมื่อเนื้อหมดไปแล้ว ยังมีอาหารอีกส่วนซ่อนอยู่ในกระดูก",
+      "headline": "อาหารในกระดูก",
+      "src": "assets/bone.mp4",
+      "startAt": 118,
+      "credit": "ภาพประกอบ   •   NOAA   2016",
+      "focus": 0.5,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "ไขมันที่ตกค้างอยู่ข้างใน เป็นแหล่งพลังงานให้จุลินทรีย์",
+      "headline": "ไขมันที่หลงเหลือ",
+      "src": "assets/bone.mp4",
+      "startAt": 126,
+      "credit": "ภาพประกอบ   •   NOAA   2016",
+      "focus": 0.59,
+      "speed": 1,
+      "zoom": 1.33,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "บางกระบวนการทำให้เกิดสาร ที่แบคทีเรียอีกกลุ่มใช้สร้างอาหารได้",
+      "headline": "เมื่อจุลินทรีย์รับช่วง",
+      "src": "assets/whale-fall-late-santa-cruz.jpg",
+      "startAt": 0,
+      "credit": "ซานตาครูซ   •   Craig Smith / NOAA",
+      "focus": 0.5,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "ซากวาฬเพียงตัวเดียว จึงอาจหล่อเลี้ยงชีวิตอื่นได้นานหลายสิบปี",
+      "headline": "หลายสิบปี",
+      "src": "assets/davidson-whale-octopuses.jpg",
+      "startAt": 0,
+      "credit": "ภาพประกอบ   •   OET / NOAA   2019",
+      "focus": 0.57,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "cover"
+    },
+    {
+      "duration": 6,
+      "caption": "ในความมืดที่แสงส่องไปไม่ถึง กระดูกเหล่านี้กลายเป็นบ้าน",
+      "headline": "บ้านหลังใหม่",
+      "src": "assets/whale-fall-noaa-archive.jpg",
+      "startAt": 0,
+      "credit": "ภาพประกอบ   •   NOAA Undersea Research",
+      "focus": 0.5,
+      "speed": 1,
+      "zoom": 1.12,
+      "fit": "contain"
+    }
+  ]
+}

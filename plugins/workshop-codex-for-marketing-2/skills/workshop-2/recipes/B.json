@@ -1,0 +1,502 @@
+{
+  "title": "เมื่อนักบินกลับมาแล้วเพื่อนแก่ลง",
+  "duration": 60,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+    {
+      "duration": 5,
+      "headline": "กลับจากยาน\nเพื่อนแก่ลง",
+      "phase": "ฉากภาพยนตร์สมมติ",
+      "caption": "ลองนึกว่าหนังเปิดเรื่องด้วยนักบินที่กลับมาเจอเพื่อนแก่ลง",
+      "clips": [
+        {
+          "src": "assets/astronaut.jpg",
+          "start": 0,
+          "duration": 2.1,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพนักบินอวกาศประกอบเรื่อง · NASA ISS047-E-142181",
+          "focus": [
+            0.44,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 1.4,
+          "duration": 1.4,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "focus": [
+            0.28,
+            0.52
+          ]
+        },
+        {
+          "src": "assets/cupola.jpg",
+          "start": 0,
+          "duration": 1.5,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพหน้าต่างสถานีอวกาศ · NASA ISS042-E-078481",
+          "focus": [
+            0.61,
+            0.5
+          ],
+          "transition": "dip"
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "เวลาบนโลก\nผ่านไปมากกว่า",
+      "phase": "โจทย์ของฉาก",
+      "caption": "นักบินบอกว่าจากกันไม่นาน แต่นาฬิกาบนโลกเดินไปไกลกว่า",
+      "clips": [
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 4,
+          "duration": 1.7,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "focus": [
+            0.6,
+            0.45
+          ]
+        },
+        {
+          "src": "assets/clock.jpg",
+          "start": 0,
+          "duration": 1.65,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "นาฬิกาอะตอม NIST-F2 · NIST",
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/astronaut.jpg",
+          "start": 0,
+          "duration": 1.65,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพนักบินอวกาศประกอบเรื่อง · NASA ISS047-E-142181",
+          "focus": [
+            0.6,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "นาฬิกาเสียจริงไหม",
+      "phase": "เริ่มทดสอบสมมติฐาน",
+      "caption": "คำถามคือเรือนหนึ่งเสีย หรือทั้งสองเรือนเดินถูกพร้อมกันได้",
+      "clips": [
+        {
+          "src": "assets/clock.jpg",
+          "start": 0,
+          "duration": 1.4,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "นาฬิกาอะตอม NIST-F2 · NIST",
+          "focus": [
+            0.54,
+            0.45
+          ]
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 8,
+          "duration": 3.6,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "graphic": {
+            "kind": "clocks",
+            "message": "เวลาที่วัดได้อาจต่างกัน",
+            "labels": [
+              "ผู้สังเกตบนยาน",
+              "ผู้สังเกตบนโลก"
+            ]
+          },
+          "transition": "flash"
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "แรงโน้มถ่วงสูง",
+      "phase": "ยานเข้าใกล้หลุมดำ",
+      "caption": "ในฉากนี้ ยานบินผ่านบริเวณที่แรงโน้มถ่วงของหลุมดำสูงมาก",
+      "clips": [
+        {
+          "src": "assets/black-hole.webm",
+          "start": 12.1,
+          "duration": 1.35,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "focus": [
+            0.45,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/black-hole.webm",
+          "start": 18,
+          "duration": 1.7,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "focus": [
+            0.63,
+            0.49
+          ]
+        },
+        {
+          "src": "assets/flyby.webm",
+          "start": 16,
+          "duration": 1.95,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางบินผ่านจำลอง · NASA SVS 14576"
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "บนยาน\nทุกอย่างยังปกติ",
+      "phase": "มุมของนักบิน",
+      "caption": "สำหรับนักบิน นาฬิกาข้างตัวและจังหวะหัวใจยังเดินตามปกติ",
+      "clips": [
+        {
+          "src": "assets/cupola.jpg",
+          "start": 0,
+          "duration": 1.4,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพหน้าต่างสถานีอวกาศ · NASA ISS042-E-078481",
+          "focus": [
+            0.32,
+            0.55
+          ]
+        },
+        {
+          "src": "assets/astronaut.jpg",
+          "start": 0,
+          "duration": 1.7,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพนักบินอวกาศประกอบเรื่อง · NASA ISS047-E-142181",
+          "focus": [
+            0.42,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 2.1,
+          "duration": 1.9,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "graphic": {
+            "kind": "clocks",
+            "message": "แต่ละคนเห็นเวลาของตนเดินปกติ",
+            "labels": [
+              "นาฬิกาบนยาน",
+              "นาฬิกาบนโลก"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "ต่างกันตอนเทียบ",
+      "phase": "เมื่อนาฬิกามาเจอกัน",
+      "caption": "แต่เมื่อนำนาฬิกามาเทียบกัน เวลาที่ผ่านไปอาจต่างกันจริง",
+      "clips": [
+        {
+          "src": "assets/black-hole.webm",
+          "start": 25,
+          "duration": 2.0,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "focus": [
+            0.46,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 5.6,
+          "duration": 3.0,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "graphic": {
+            "kind": "clocks",
+            "message": "เวลาที่วัดได้อาจต่างกัน",
+            "labels": [
+              "ผู้สังเกตบนยาน",
+              "ผู้สังเกตบนโลก"
+            ]
+          },
+          "transition": "flash"
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "แรงโน้มถ่วง\nมีผลต่อเวลา",
+      "phase": "ทฤษฎีสัมพัทธภาพ",
+      "caption": "นี่คือผลของแรงโน้มถ่วงต่อเวลา ที่ทฤษฎีสัมพัทธภาพอธิบายไว้",
+      "clips": [
+        {
+          "src": "assets/black-hole.webm",
+          "start": 31,
+          "duration": 2.0,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "focus": [
+            0.6,
+            0.52
+          ]
+        },
+        {
+          "src": "assets/flyby.webm",
+          "start": 26,
+          "duration": 3.0,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางบินผ่านจำลอง · NASA SVS 14576",
+          "graphic": {
+            "kind": "route",
+            "message": "วิถีต่างกัน เวลาที่สะสมต่างกัน",
+            "labels": [
+              "ใกล้มวลมหาศาล",
+              "ไกลออกมาจากหลุมดำ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "ใกล้เกินไป\nอาจกลับไม่ได้",
+      "phase": "ข้อจำกัดของการเดินทาง",
+      "caption": "ยิ่งเข้าใกล้หลุมดำ เส้นทางบินกลับออกมาก็ยิ่งต้องระวัง",
+      "clips": [
+        {
+          "src": "assets/black-hole.webm",
+          "start": 37,
+          "duration": 1.1,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "focus": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "src": "assets/flyby.webm",
+          "start": 35,
+          "duration": 1.05,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางบินผ่านจำลอง · NASA SVS 14576"
+        },
+        {
+          "src": "assets/plunge.webm",
+          "start": 39,
+          "duration": 1.05,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางตกสู่หลุมดำจำลอง · NASA SVS 14576"
+        },
+        {
+          "src": "assets/black-hole.webm",
+          "start": 44,
+          "duration": 1.8,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "graphic": {
+            "kind": "route",
+            "message": "เส้นทางบินเป็นส่วนหนึ่งของคำตอบ",
+            "labels": [
+              "วิถีผ่านและกลับออกมา",
+              "แนวขอบฟ้าเหตุการณ์"
+            ]
+          },
+          "transition": "dip"
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "ขอบฟ้าเหตุการณ์",
+      "phase": "จุดที่สัญญาณย้อนออกมาไม่ได้",
+      "caption": "ถ้ายานข้ามขอบฟ้าเหตุการณ์ไปแล้ว สัญญาณจะกลับออกมาไม่ได้",
+      "clips": [
+        {
+          "src": "assets/plunge.webm",
+          "start": 41.3,
+          "duration": 2.15,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางตกสู่หลุมดำจำลอง · NASA SVS 14576"
+        },
+        {
+          "src": "assets/black-hole.webm",
+          "start": 48,
+          "duration": 2.85,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "graphic": {
+            "kind": "route",
+            "message": "ข้ามแล้ว สัญญาณกลับออกมาไม่ได้",
+            "labels": [
+              "ภายนอกขอบฟ้าเหตุการณ์",
+              "ทิศทางการตกเข้าไป"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "บนโลกก็วัดได้",
+      "phase": "นาฬิกาความแม่นยำสูง",
+      "caption": "บนโลกเราก็วัดผลแบบนี้ได้ ด้วยนาฬิกาที่เที่ยงตรงมากพอ",
+      "clips": [
+        {
+          "src": "assets/clock.jpg",
+          "start": 0,
+          "duration": 2.1,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "นาฬิกาอะตอม NIST-F2 · NIST",
+          "transition": "flash"
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 7.3,
+          "duration": 1.5,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "focus": [
+            0.62,
+            0.59
+          ]
+        },
+        {
+          "src": "assets/clock.jpg",
+          "start": 0,
+          "duration": 1.4,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "นาฬิกาอะตอม NIST-F2 · NIST",
+          "focus": [
+            0.28,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "ขึ้นกับเส้นทางของยาน",
+      "phase": "ตำแหน่งและความเร็ว",
+      "caption": "แต่เวลาที่ต่างกันเท่าไร ขึ้นอยู่กับตำแหน่งและความเร็วของยาน",
+      "clips": [
+        {
+          "src": "assets/flyby.webm",
+          "start": 46,
+          "duration": 2.2,
+          "fit": "contain",
+          "grade": "cool",
+          "credit": "เส้นทางบินผ่านจำลอง · NASA SVS 14576"
+        },
+        {
+          "src": "assets/black-hole.webm",
+          "start": 54,
+          "duration": 2.8,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจำลองหลุมดำ · NASA SVS 14576",
+          "graphic": {
+            "kind": "route",
+            "message": "เส้นทางบินเป็นส่วนหนึ่งของคำตอบ",
+            "labels": [
+              "วิถีผ่านและกลับออกมา",
+              "แนวขอบฟ้าเหตุการณ์"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "duration": 5,
+      "headline": "ทั้งคู่บอก\nเวลาถูก",
+      "phase": "ตอบคำถามของฉาก",
+      "caption": "พอกลับถึงโลก นักบินกับเพื่อนจึงตอบพร้อมกันได้ ว่านาฬิกาไม่เสีย",
+      "clips": [
+        {
+          "src": "assets/astronaut.jpg",
+          "start": 0,
+          "duration": 1.65,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพนักบินอวกาศประกอบเรื่อง · NASA ISS047-E-142181",
+          "focus": [
+            0.47,
+            0.45
+          ]
+        },
+        {
+          "src": "assets/earth-orbit.webm",
+          "start": 3.3,
+          "duration": 1.55,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "ภาพจากสถานีอวกาศ · NASA",
+          "focus": [
+            0.42,
+            0.5
+          ]
+        },
+        {
+          "src": "assets/clock.jpg",
+          "start": 0,
+          "duration": 1.8,
+          "fit": "cover",
+          "grade": "cool",
+          "credit": "นาฬิกาอะตอม NIST-F2 · NIST",
+          "graphic": {
+            "kind": "clocks",
+            "message": "เวลาที่วัดได้อาจต่างกัน",
+            "labels": [
+              "ผู้สังเกตบนยาน",
+              "ผู้สังเกตบนโลก"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

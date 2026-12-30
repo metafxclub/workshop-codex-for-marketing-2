@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop 02 • เลือกแนวสารคดี</title>
+<style>
+@font-face{font-family:K;src:url('../fonts/Kanit-SemiBold.ttf')}*{box-sizing:border-box}
+:root{color-scheme:dark;--a:#84f2d5;--base:#0c151e;--dim:#b4c0cc;--stroke:#30404c}
+body{margin:0;background:#0a121b;color:#f4f7fa;font:16px/1.6 Tahoma,system-ui,sans-serif}
+main{max-width:1500px;margin:auto;padding:30px max(20px,4vw) 72px}header,.row,.row2,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid var(--stroke)}strong,h1,h2,.k,b,button{font-family:K,sans-serif;font-weight:400}
+button,a,select,input{font-size:inherit}button,a,select{cursor:pointer}button{border:none}b{color:var(--a);letter-spacing:2px;font-size:14px}
+a{color:var(--a);text-underline-offset:3px}h1{font-size:clamp(34px,4vw,59px);line-height:1.22;margin:36px 0 7px}
+p{margin:4px 0;color:var(--dim)}h2{margin:0;font-size:22px;line-height:1.45}
+.grid{margin:27px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:18px}
+article,.panel,dialog{border-radius:18px;border:1px solid var(--stroke);background:#101e2a;overflow:hidden}article{display:flex;flex-direction:column}
+article.selected{outline:2px solid var(--a);outline-offset:3px}.cover{position:relative;padding:0;width:100%;aspect-ratio:16/10;display:block;background:#050d15;overflow:hidden}
+.cover img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .3s}.cover:hover img{transform:scale(1.04)}
+.k,.play,.time{position:absolute;top:12px;left:12px;font-size:22px;line-height:38px;width:38px;border-radius:9px;color:#081823}
+.play,.time{color:white;background:#0a101bd9;top:auto;bottom:10px;border-radius:50%;font-size:15px}.time{left:auto;right:10px;line-height:28px;width:auto;padding:0 10px;border-radius:6px;font-size:13px}
+.details{padding:18px 18px 15px;flex:1}.details p{font-size:15px;line-height:1.55}
+.select{margin:0 18px 18px;background:#223544;color:white;padding:10px;border-radius:10px}
+.selected .select,.primary{color:#09231d;background:var(--a)}
+.panel{padding:clamp(17px,3vw,34px);margin:22px 0}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(197px,100%),1fr));gap:18px;margin:20px 0}
+select,input,textarea{background:#0b151f;border-radius:9px;border:1px solid #425564;color:white;font:16px/1.5 Tahoma,sans-serif;padding:11px;width:100%;margin-top:6px}
+textarea{resize:vertical}.row2{justify-content:flex-start}.row2 label{flex:1;min-width:min(265px,100%)}
+.primary,.secondary{padding:11px 21px;border-radius:11px}.secondary{background:#203443;color:white}
+.actions{margin-top:15px}.actions span{color:var(--a)}dialog{padding:14px;width:min(870px,95vw);max-height:95dvh}dialog::backdrop{background:#04080de8}
+video{width:100%;height:65vh;border-radius:9px;background:#03070b;margin-top:10px}audio{max-width:100%;margin-top:18px}small{display:block;font-size:14px;color:#b5c4d4;line-height:1.55;margin-top:9px}
+:focus-visible{outline:3px solid #ffcf83;outline-offset:4px}footer{font-size:14px;line-height:1.8;color:#99b3c4}
+@media(min-width:1220px){.grid{grid-template-columns:repeat(4,1fr)}}@media(max-width:540px){main{padding-top:18px}header{font-size:14px}h1{margin-top:27px}.panel{padding:16px}}
+#pairs{scroll-margin-top:12px}
+#pairs summary{cursor:pointer;font:clamp(19px,2.2vw,24px)/1.5 K,sans-serif}
+#pairs summary::marker{color:var(--a)}
+#pairs summary span{color:var(--a);margin-left:.4em;white-space:nowrap}
+#pairs[open] summary{margin-bottom:10px}
+.pair-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,1fr);gap:24px;margin-top:16px}
+#matrix{border-spacing:4px;table-layout:fixed;width:100%;text-align:center;font:16px K,sans-serif}
+#matrix th{font-weight:400;color:var(--dim);line-height:1.4}
+#matrix th span{font-size:13px;display:block}
+#matrix td{padding:0}
+#matrix button{width:100%;padding:6px 0;min-height:42px;background:#213748;color:#f2f7fa;border-radius:7px;letter-spacing:.04em}
+#matrix button.same{box-shadow:inset 0 0 0 1px #7392a8}
+#matrix button:hover{background:#35556d}
+#matrix button[aria-pressed=true]{background:var(--a);color:#062721;box-shadow:none;text-decoration:underline;text-underline-offset:4px}
+#matrix button:focus-visible{outline-offset:0;position:relative}
+.pair-info{border-left:1px solid var(--stroke);padding:12px 0 12px 24px;align-self:center}
+#pairTitle{font:21px/1.45 K,sans-serif;color:var(--a);margin:0 0 12px}
+#pairIdea{font-size:17px;color:white;margin-bottom:14px}
+#pairApply{margin-top:16px}
+@media(max-width:1080px){.pair-layout{grid-template-columns:minmax(0,1fr);gap:12px}.pair-info{border:0;border-top:1px solid var(--stroke);padding:16px 0 0}}
+@media(max-width:775px){#matrix th span{display:none}#matrix{border-spacing:3px;font-size:15px}#matrix button{letter-spacing:0;min-height:38px}}
+@media(max-width:460px){#matrix{border-spacing:2px;font-size:13px}#matrix button{border-radius:4px;min-height:34px}#pairs{padding:12px}#pairTitle{font-size:19px}#pairIdea{font-size:16px}}
+</style></head>
+<body><main><header><strong>METAFXCLUB　 /　 WORKSHOP 02</strong><b>DOCUMENTARY STUDIO</b></header>
+<h1>คุณอยากเล่าเรื่องแบบไหน</h1>
+<p>กดที่ภาพเพื่อดูตัวอย่าง 1 นาที เลือกตัวอักษรเดียวเพื่อใช้ทั้งชุด หรือผสมวิธีเล่ากับภาพด้านล่าง</p>
+<div class="grid" id="tiles"></div>
+<details class="panel" id="pairs">
+<summary>จับคู่แนวหลักกับวิธีเล่า <span>64 คู่</span></summary>
+<p id="pairHelp">อ่านรหัสจากซ้ายไปขวา ตัวแรกคือแนวหลักตามแถว ตัวหลังคือวิธีเล่าตามคอลัมน์ เช่น HC ใช้ภาพ ฟุตเทจ จังหวะตัด และเสียงของ H แต่เล่าแบบ C กดที่คู่เพื่อดูตัวอย่างและตั้งค่าในช่องด้านล่าง</p>
+<div class="pair-layout">
+<table id="matrix" aria-label="แนวหลักตามแถวและวิธีเล่าตามคอลัมน์" aria-describedby="pairHelp pairKeys">
+<thead><tr id="pairHead"><th scope="col">ชุด<span>วิธีเล่า →</span></th></tr></thead>
+<tbody id="pairBody"></tbody>
+</table>
+<div class="pair-info">
+<div aria-live="polite" aria-atomic="true">
+<h2 id="pairTitle"></h2>
+<p id="pairIdea"></p>
+<p id="pairMedia"></p>
+</div>
+<small>ตัวอย่างนี้ช่วยวางบท คำสั่งใช้หัวข้อที่คุณกรอกเอง ปรับภาพ ฟุตเทจ จังหวะตัด และเสียงต่อได้ในช่องด้านล่าง</small>
+<button class="primary" id="pairApply">ไปที่หัวข้อและคำสั่ง</button>
+</div>
+</div>
+<small id="pairKeys">ช่องกรอบบางใช้แนวเดียวกันทั้งชุด • ใช้ปุ่มลูกศรเลื่อนช่อง แล้วกด Enter เพื่อเลือก</small>
+</details>
+<section class="panel" id="editor">
+<div class="row"><h2 id="choice">เลือกแนวหลัก</h2><button id="undo" class="secondary">กลับไปใช้ชุดเดิม</button></div>
+<div class="opts" id="options"></div>
+<div class="row2"><label>เสียงบรรยาย OmniVoice<select id="voice"></select></label><audio controls preload="none" id="sample"></audio></div>
+<p id="voiceDesc"></p>
+<label>หัวข้อของคุณ<input id="topic" placeholder="เช่น ทำไมเรือร้างถึงกลับเข้าฝั่งเอง" maxlength="190"></label>
+<label>คำสั่งสำหรับส่งให้ Codex<textarea id="prompt" readonly rows="4"></textarea></label>
+<div class="actions"><span id="notice" role="status"></span><button class="primary" id="copy">คัดลอกคำสั่ง</button></div>
+<small>ขนาดภาพตามแนวภาพที่เลือก บท ฟุตเทจ และจังหวะเป็นข้อกำกับให้ Codex วางแผนงานใหม่ วิธีตัดอาจต้องปรับให้เข้ากับวัตถุดิบ</small>
+</section>
+<footer>เสียงสังเคราะห์ด้วย OmniVoice • ตรวจเงื่อนไข CC BY-NC ของโมเดลก่อนใช้หาเงินหรือจัดอบรมแบบเสียค่าเรียน<br>ภาพตัวอย่างใช้เพื่อเลือกแนวเท่านั้น งานจริงเริ่มจากข้อมูลและสื่อที่มีสิทธิ์ใช้ของแต่ละเรื่อง</footer>
+</main>
+<dialog id="player" aria-labelledby="playTitle"><div class="row"><h2 id="playTitle"></h2><button id="close" class="secondary">ปิด ✕</button></div><video controls playsinline preload="none" id="clip"></video><p id="visualInfo"></p><div class="actions"><a id="file" download>ดาวน์โหลดตัวอย่าง</a><button id="pick" class="primary">ใช้แนวนี้</button></div></dialog>
+<script>
+const catalog={"A": {"code": "A", "name": "เรื่องเล่าแบรนด์", "title": "แก้วแรกที่ลูกค้าส่งคืน", "story": "เปิดด้วยปัญหาของลูกค้า ตามดูการตัดสินใจ แล้วพิสูจน์ผล", "visual": "ภาพเบื้องหลังกับป้ายแบรนด์", "footage": "วัตถุดิบ กระบวนการ คนใช้ ผลิตภัณฑ์", "edit": "ตัดตามขั้นตอน ปิดด้วยรายละเอียดที่จำได้", "script": "brand", "voice": "f02", "color": "F3BB76", "aspect": 9}, "B": {"code": "B", "name": "หนังกับวิทยาศาสตร์", "title": "นาฬิกาเรือนไหนเดินผิด", "story": "เริ่มจากฉากสมมติ ตั้งข้อสงสัย ทดสอบกับหลักฟิสิกส์", "visual": "ฟุตเทจสลับภาพเปรียบเทียบ", "footage": "ภาพทดลองและแบบจำลองที่ระบุแหล่ง", "edit": "คัตสลับคำถามและหลักฐาน", "script": "movie", "voice": "m09", "color": "7FBCFF", "aspect": 9}, "C": {"code": "C", "name": "ประวัติศาสตร์บนแผนที่", "title": "ใครหยุดทัพอเล็กซานเดอร์", "story": "เปิดที่ปลายทาง ย้อนดูเส้นทาง แล้วกลับมาตอบว่าเหตุใดจึงหยุด", "visual": "แผนที่เดินเส้นตามปี", "footage": "พิกัด ภูมิประเทศ เอกสารประวัติศาสตร์", "edit": "ตามตำแหน่งจริง หยุดที่จุดพลิก", "script": "map_history", "voice": "m08", "color": "E6CB8B", "aspect": 16}, "D": {"code": "D", "name": "ไวรัลจับจุด", "title": "จุดสีชมพูใต้ทะเล", "story": "ชวนหาจุดเล็ก ขยับเข้าใกล้ แล้วเฉลยพฤติกรรม", "visual": "วงไฟและลูกศรติดตามจุดสนใจ", "footage": "เหตุการณ์จริงที่ตามเป้าหมายได้", "edit": "เข้าเรื่องทันที ซูมเน้น ตัดวลีสั้น", "script": "viral", "voice": "f09", "color": "63E5CA", "aspect": 9}, "E": {"code": "E", "name": "ฟุตบอลอ่านเกม", "title": "ก่อนสัมผัสแรก", "story": "มองคนก่อนมองบอล ย้อนจังหวะตัดสินใจ แล้วดูผล", "visual": "ป้ายผู้เล่น แช่เฟรม และภาพย้อน", "footage": "ฟุตเทจกีฬาที่มีสิทธิ์ใช้และเห็นจังหวะต่อเนื่อง", "edit": "หยุดภาพ ติดป้าย ย้อนดู แล้วปล่อยเกม", "script": "football", "voice": "m03", "color": "C0E875", "aspect": 9}, "F": {"code": "F", "name": "ข่าวหุ้นการ์ดเข้ม", "title": "รายได้โต กำไรหายไปไหน", "story": "ชวนสังเกตตัวเลขขัดกัน ไล่งบทีละบรรทัด แล้วเทียบฐานเดียวกัน", "visual": "การ์ดตัวเลขและกราฟคู่", "footage": "งบและข้อมูลพร้อมหน่วย ช่วงเวลา และแหล่ง", "edit": "เปิดกราฟตามประโยค เว้นเวลาอ่าน", "script": "finance", "voice": "f08", "color": "FF937F", "aspect": 9}, "G": {"code": "G", "name": "สารคดีอวกาศ", "title": "ทำไมดวงจันทร์หันด้านเดิม", "story": "เริ่มจากสิ่งที่เห็น ทดลองด้วยของใกล้ตัว แล้วสังเกตอีกครั้ง", "visual": "ภาพกว้างสลับแผนภาพอธิบาย", "footage": "ภาพสำรวจและภาพจำลองที่ระบุชนิด", "edit": "ค่อย ๆ เข้าใกล้ สลับภาพอธิบาย", "script": "film", "voice": "m09", "color": "AEAEFF", "aspect": 16}, "H": {"code": "H", "name": "ลึกลับใต้ทะเล", "title": "ซี่โครงกลางความมืด", "story": "ให้คนดูเห็นเบาะแสทีละชิ้น ค่อยเปิดหลักฐาน ย้อนกลับไปหาภาพแรก", "visual": "ภาพเต็มจอ หัวเรื่องบน ซับล่าง", "footage": "บันทึกภาคสนาม ภาพเก่า แผนที่ ภาพประกอบมีป้าย", "edit": "พักก่อนเฉลย ซูมช้า สลับภาพตามคำ", "script": "film", "voice": "f07", "color": "5ED0EA", "aspect": 9}},speakers={"m08": {"name": "คราม", "label": "ชายทุ้มลึก · เวรดึก"}, "f07": {"name": "ริน", "label": "หญิงเสียงใส · เล่าเรื่องลึกลับ"}, "m09": {"name": "ภู", "label": "ชายสุขุม · สารคดีธรรมชาติ"}, "f08": {"name": "วาด", "label": "หญิงนุ่มชัด · สารคดีประวัติศาสตร์"}, "m10": {"name": "นนท์", "label": "ชายหนุ่ม · ละครชีวิต"}, "f09": {"name": "พลอย", "label": "หญิงสดใส · บทสนทนา"}, "m01": {"name": "ปั้น", "label": "เด็กช่างสงสัย"}, "m02": {"name": "โอม", "label": "ชายหนุ่มพากย์กีฬา"}, "m03": {"name": "เขต", "label": "ชายวัยทำงานอ่านข่าว"}, "m04": {"name": "ลุงมั่น", "label": "ชายสูงวัยเล่าเรื่องผี"}, "m05": {"name": "ต้น", "label": "เสียงเล่าสารคดี"}, "m06": {"name": "อุ่น", "label": "ชายหนุ่มเสียงนุ่มอบอุ่น"}, "m07": {"name": "นที", "label": "ชายหนุ่มเสียงทุ้มมั่นใจ"}, "f01": {"name": "ขิม", "label": "เด็กหญิงนักประดิษฐ์"}, "f02": {"name": "แพร", "label": "หญิงสาวเสียงเย็น"}, "f03": {"name": "จูน", "label": "หญิงวัยผู้ใหญ่คุยพอดแคสต์"}, "f04": {"name": "พิม", "label": "หญิงวัยกลางคนเสียงชัด"}, "f05": {"name": "ยายบัว", "label": "หญิงสูงวัยเสียงอ่อนโยน"}, "f06": {"name": "เดือน", "label": "หญิงเสียงลึกเย็น"}}, el=id=>document.getElementById(id), codes=Object.keys(catalog)
+let selected='A', preview='A'
+const fields={story:'วิธีเล่า',visual:'ภาพ',footage:'ฟุตเทจ',edit:'จังหวะตัด'}
+for(const [key,label] of Object.entries(fields)){
+ const l=document.createElement('label')
+ l.innerHTML=label+'<select id="'+key+'">'+codes.map(c=>'<option value="'+c+'">'+c+' · '+catalog[c].name+'</option>').join('')+'</select><small id="'+key+'Desc"></small>'
+ el('options').append(l);el(key).onchange=sync
+}
+for(const [k,v] of Object.entries(speakers).sort())el('voice').add(new Option(v.name+' · '+v.label,k))
+function changeAudio(){let k=el('voice').value;el('sample').src='../voices/'+k+'-voice.mp3';el('voiceDesc').textContent=speakers[k].label;sync()}
+el('voice').onchange=changeAudio
+const pairIdeas={
+ "A": [
+  "เริ่มที่แก้วกาแฟที่ลูกค้าส่งคืน ตามดูการปรับสูตร แล้วให้ลูกค้าชิมอีกครั้งก่อนสรุปผล",
+  "ตั้งคำถามจากโฆษณาสมมติว่าแก้วนี้เก็บความเย็นได้ทั้งวันไหม ถ่ายการวัดอุณหภูมิภายใต้เงื่อนไขเดียวกัน",
+  "เปิดที่สินค้าบนชั้น ย้อนเส้นทางจากแหล่งวัตถุดิบผ่านโรงงาน แล้วกลับมาดูว่าขั้นตอนไหนกำหนดคุณภาพ",
+  "ให้คนดูหารอยเล็ก ๆ บนฝากล่อง ซูมให้เห็นรอยรั่ว แล้วพาไปดูการทดสอบฝาแบบใหม่",
+  "หยุดภาพก่อนช่างเทส่วนผสม ย้อนดูว่าช่างสังเกตอะไร แล้วปล่อยภาพต่อให้เห็นผลกับเนื้อขนม",
+  "เริ่มจากยอดขายเพิ่มแต่ของเสียก็เพิ่ม เทียบจำนวนที่ผลิตและจำนวนที่ทิ้งในช่วงเดียวกันบนป้ายข้างสินค้า",
+  "ชวนทายว่าห่อแบบใดกันชื้นได้ดีกว่า ทดลองกับขนมชุดเดียวกัน แล้วให้ดูผลเมื่อเปิดห่อ",
+  "เปิดด้วยภาพสินค้าคืนร้าน เผยรอยพับบนกล่องและภาพจากสายพานทีละชิ้น ก่อนย้อนกลับมาอธิบายสาเหตุ"
+ ],
+ "B": [
+  "ตามคนที่อยากถ่ายฉากไร้น้ำหนักด้วยงบจำกัด ให้เห็นการลองถ่าย แล้วเทียบผลกับภาพอ้างอิง",
+  "เริ่มที่ฉากสมมติซึ่งนาฬิกาเดินไม่เท่ากัน ตั้งคำถามเรื่องเวลา แล้วเทียบกับผลการทดลองที่มีแหล่งอ้างอิง",
+  "เปิดที่ฉากสำรวจดวงจันทร์ ย้อนหมุดเวลาของภารกิจจริง แล้วกลับมาตรวจรายละเอียดในฉาก",
+  "ให้ดูฉากสมมติสองครั้งเพื่อจับทิศเงา จากนั้นเปรียบเทียบกับการส่องไฟบนแบบจำลอง",
+  "หยุดฉากก่อนรถเหินสะพาน ย้อนดูความเร็วและทางลาด แล้วเทียบวิถีกับการคำนวณโดยระบุสมมติฐาน",
+  "ถามว่ายานในเรื่องมีเชื้อเพลิงพอไหม เทียบระยะทาง อัตราสิ้นเปลือง และปริมาณเชื้อเพลิงในหน่วยเดียวกัน",
+  "เริ่มจากเสียงระเบิดในฉากอวกาศ ใช้ภาพทดลองเรื่องตัวกลาง แล้วกลับมาฟังฉากเดิมพร้อมคำอธิบาย",
+  "เริ่มที่วิทยุเงียบกลางภารกิจสมมติ เผยระยะทางและเวลาส่งสัญญาณ ก่อนเทียบคำอธิบายที่เป็นไปได้"
+ ],
+ "C": [
+  "เปิดที่ร้านซึ่งรับของช้า ปักเส้นทางขนส่งเดิมและทางใหม่ แล้วเทียบเวลาถึงจริงจากบันทึกการส่ง",
+  "เทียบเส้นทางเดินทัพในฉากสมมติกับภูเขาและแม่น้ำบนแผนที่จริง ระบุจุดที่หลักฐานยังไม่พอ",
+  "เปิดที่จุดหยุดทัพ ย้อนลากเส้นตามเมืองและปีที่เดินทางผ่าน แล้วกลับมาตอบว่าทำไมจึงหยุดตรงนั้น",
+  "ชวนมองหาช่องแคบเล็ก ๆ ในเส้นทางค้า ขยายตำแหน่งนั้น แล้วอธิบายผลต่อการเดินเรือ",
+  "หยุดเส้นทางก่อนถึงทางแยก ย้อนดูตำแหน่งเสบียงและสภาพภูมิประเทศ แล้วเดินเส้นต่อไปตามบันทึก",
+  "ตั้งคำถามว่าทำไมเส้นทางที่สั้นกว่าจึงใช้เวลานานกว่า เทียบระยะทางและวันเดินทางของแต่ละช่วง",
+  "ชวนเดาเส้นทางที่น้ำจะไหล ใช้แผนที่ระดับความสูงตรวจคำตอบ แล้วตามน้ำไปถึงปากแม่น้ำ",
+  "เริ่มที่พิกัดสุดท้ายของเรือ เปิดบันทึกท่าเรือและเส้นทางทีละช่วง แยกจุดยืนยันได้ออกจากจุดคาดการณ์"
+ ],
+ "D": [
+  "เปิดคลิปตอนลูกค้าแกะห่อไม่ออก ชี้จุดที่มือสะดุด แล้วเทียบกับการแกะบรรจุภัณฑ์รุ่นปรับปรุง",
+  "ให้จับจุดในภาพลวงตาที่ดูเหมือนวัตถุหายไป แล้วเทียบกับภาพอีกมุมเพื่อทดสอบคำอธิบาย",
+  "วงตำแหน่งสัตว์ที่ติดเครื่องส่งสัญญาณ ไล่ตามภาพที่ลงวันเวลาไว้ แล้วเผยว่ามันกลับมาที่เดิมหรือไม่",
+  "ให้คนดูหาจุดสีชมพูใต้ทะเล ค่อยขยายและชี้ตำแหน่ง ก่อนเฉลยพฤติกรรมที่เห็นในคลิป",
+  "หยุดก่อนนกพุ่งลงน้ำ ชี้ทิศหัวและแนวสายตา แล้วย้อนสั้น ๆ ให้เห็นว่าเหยื่ออยู่ตรงไหน",
+  "ชี้ตัวเลขบนฉลากที่มักอ่านข้าม เทียบขนาดหนึ่งหน่วยบริโภคกับทั้งถุง แล้วเฉลยปริมาณจริง",
+  "ให้ทายว่าทำไมเหรียญดูเหมือนลอยขึ้นเมื่อเติมน้ำ วงขอบเหรียญก่อนและหลัง แล้วอธิบายการหักเห",
+  "เปิดรอยเคลื่อนไหวข้างพุ่มไม้ ชี้เงาและใบไม้ที่สั่นทีละจุด ก่อนย้อนภาพให้เห็นตัวสัตว์"
+ ],
+ "E": [
+  "ตามโจทย์ของโค้ชที่อยากให้ทีมเสียบอลน้อยลง ติดป้ายคนรับ แล้วเทียบจังหวะก่อนและหลังซ้อม",
+  "ตั้งคำถามว่าลูกยิงโค้งแบบฉากสมมติเป็นไปได้ไหม ตามวิถีลูกจริงและระบุข้อจำกัดของมุมกล้อง",
+  "เริ่มที่ประตู ย้อนลำดับการส่งจากแดนหลังทีละคน แล้วกลับมาให้ดูว่าพื้นที่ว่างเกิดขึ้นเมื่อไร",
+  "ท้าให้หาคนที่เปิดพื้นที่โดยไม่ได้แตะบอล หยุดเฟรมและติดป้าย ก่อนปล่อยจังหวะยิงอีกครั้ง",
+  "ให้ดูคนรับก่อนดูบอล แช่ภาพตอนเหลือบมอง ย้อนดูคู่แข่ง แล้วปล่อยให้เห็นผลของสัมผัสแรก",
+  "เริ่มจากทีมที่ครองบอลมากแต่ยิงน้อย เทียบจำนวนครั้งที่เข้ากรอบเขตโทษกับจังหวะยิงจากเกมเดียวกัน",
+  "ชวนคาดทางจ่ายจากทิศลำตัว หยุดให้ลองเลือกช่อง แล้วเล่นภาพจริงต่อเพื่อตรวจคำตอบ",
+  "เปิดที่กองหน้าหลุดเดี่ยว ซ่อนคำอธิบายไว้ก่อน ค่อยย้อนให้เห็นตัวประกบและจังหวะก้าวพลาด"
+ ],
+ "F": [
+  "ตามร้านที่ขายดีแต่เงินสดไม่พอ จัดการ์ดแยกยอดขาย ลูกหนี้ และเงินสดรับ แล้วดูผลหลังปรับรอบเก็บเงิน",
+  "ทดสอบคำกล่าวสมมติว่าลงทุนแล้วเงินจะเพิ่มเท่าตัว เทียบผลตอบแทนที่ต้องการกับข้อมูลจริงในช่วงเดียวกัน",
+  "เปิดที่ราคาหุ้นหลังประกาศงบ ย้อนการ์ดตามวันเปิดเผยข้อมูล แล้วแยกสิ่งที่ทราบในแต่ละวัน",
+  "ชวนหาตัวเลขที่สวนทางกับกำไรบนการ์ดงบ ขยายบรรทัดรายการพิเศษ แล้วอธิบายผลที่มีต่อยอดรวม",
+  "หยุดกราฟก่อนบริษัทตัดสินใจลงทุน ย้อนดูข้อมูลที่มีตอนนั้น แล้วเปิดผลประกอบการงวดถัดไป",
+  "เริ่มด้วยยอดขายโตแต่กำไรลด ไล่รายได้ ต้นทุน และค่าใช้จ่ายบนกราฟคู่ โดยใช้รอบบัญชีเดียวกัน",
+  "ชวนทายผลของดอกเบี้ยที่เพิ่มขึ้น ทดลองเปลี่ยนอัตราในตัวอย่างเงินกู้คงต้น แล้วเทียบภาระดอกเบี้ย",
+  "เปิดปริศนาเงินสดหายทั้งที่มีกำไร เผยการ์ดลูกหนี้ สินค้าคงคลัง และกระแสเงินสดทีละใบ"
+ ],
+ "G": [
+  "เริ่มจากโจทย์ของทีมสำรวจที่ต้องส่งภาพกลับโลก เล่าการเลือกเสาอากาศด้วยภาพยาน แล้วดูผลการรับสัญญาณ",
+  "เทียบฉากสมมติที่ยานเลี้ยวทันใจกับแผนภาพวิถีโคจร ใช้ข้อมูลภารกิจจริงอธิบายข้อจำกัด",
+  "เปิดด้วยภาพปลายทาง ย้อนตามปีปล่อยยานและจุดเหวี่ยงผ่านดาว แล้วกลับมาดูภาพที่ยานส่งมา",
+  "ท้าให้หาจุดสว่างที่ขยับในภาพท้องฟ้า เทียบภาพต่างเวลา ก่อนใช้แผนภาพเฉลยตำแหน่ง",
+  "หยุดภาพก่อนยานแตะพื้น ย้อนลำดับการลดความเร็ว แล้วเปรียบเทียบแผนลงจอดกับภาพจริง",
+  "เริ่มจากดาวที่ดูสว่างกว่าแต่ไกลกว่า เทียบระยะทางกับความส่องสว่างโดยแยกหน่วยและอ้างแหล่งข้อมูล",
+  "เปิดด้วยด้านเดิมของดวงจันทร์ ให้ลองหมุนลูกบอลรอบตัว แล้วเทียบกับแผนภาพการหมุนและการโคจร",
+  "เผยสัญญาณแปลกจากอวกาศทีละเบาะแส เทียบตำแหน่งและช่วงเวลาที่ตรวจพบ ก่อนสรุปสิ่งที่ยังตอบไม่ได้"
+ ],
+ "H": [
+  "ตามทีมสำรวจที่ต้องระบุวัตถุบนพื้นทะเล ให้เห็นปัญหาเรื่องแสง การปรับกล้อง และผลที่ยืนยันได้จากภาพ",
+  "เปรียบเทียบฉากสัตว์ยักษ์สมมติกับภาพสำรวจ ใช้วัตถุอ้างอิงขนาดและแจ้งเมื่อมุมภาพทำให้วัดไม่ได้",
+  "เริ่มจากซากเรือในปัจจุบัน ย้อนวันออกเรือและเส้นทางจากบันทึก ก่อนกลับมาดูหลักฐานใต้ทะเล",
+  "ให้หาหนวดเล็ก ๆ ระหว่างกระดูก ค่อยขยายภาพสำรวจ แล้วเฉลยสิ่งมีชีวิตที่ซ่อนอยู่",
+  "หยุดก่อนสัตว์ทะเลพุ่งออกจากทราย ย้อนดูทิศการเคลื่อนไหว แล้วปล่อยภาพต่อเพื่ออธิบายพฤติกรรม",
+  "เปิดด้วยภาพซากวาฬต่างปี เทียบจำนวนสิ่งมีชีวิตต่อพื้นที่สำรวจเท่ากัน แล้วระบุข้อจำกัดของการนับ",
+  "ชวนทายว่าแสงไปถึงก้นทะเลได้แค่ไหน ใช้ภาพจำลองการลดลงของแสง แล้วกลับมาดูภาพจากยานสำรวจ",
+  "เผยแนวโค้งสีขาวในความมืด ตามดูซี่โครงและสิ่งมีชีวิตรอบซาก ก่อนย้อนภาพแรกเพื่อไขปริศนา"
+ ]
+}
+
+const baseNames=['แบรนด์','หนัง','แผนที่','ไวรัล','ฟุตบอล','หุ้น','อวกาศ','ใต้ทะเล']
+const storyNames=['แก้ปัญหา','พิสูจน์','ไล่เวลา','จับจุด','ย้อนเกม','เทียบเลข','ทดลอง','ไขปริศนา']
+function pairHeading(row,axis,k,label){
+ const th=document.createElement('th'),name=document.createElement('span')
+ th.scope=axis
+ th.style.color='#'+catalog[k].color
+ th.textContent=k
+ name.textContent=label
+ th.append(name)
+ th.setAttribute('aria-label',(axis==='row'?'ชุดหลัก ':'เล่าแบบ ')+k+' '+catalog[k].name)
+ row.append(th)
+}
+codes.forEach((k,i)=>pairHeading(el('pairHead'),'col',k,storyNames[i]))
+function pairFocus(button){
+ const previous=el('matrix').querySelector('button[tabindex="0"]')
+ if(previous)previous.tabIndex=-1
+ button.tabIndex=0
+}
+codes.forEach((base,i)=>{
+ const row=el('pairBody').insertRow()
+ pairHeading(row,'row',base,baseNames[i])
+ codes.forEach((story,j)=>{
+  const button=document.createElement('button')
+  button.id='pair'+base+story
+  button.type='button'
+  button.tabIndex=-1
+  button.textContent=base+story
+  button.setAttribute('aria-label','ชุด '+base+' '+catalog[base].name+' เล่าแบบ '+story+' '+catalog[story].name)
+  button.setAttribute('aria-pressed','false')
+  if(base===story)button.className='same'
+  button.onclick=()=>setStyle(base,story)
+  button.onfocus=()=>pairFocus(button)
+  button.onkeydown=event=>{
+   const step={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[event.key]
+   if(!step)return
+   event.preventDefault()
+   const next=el('pair'+codes[i+step[0]]+codes[j+step[1]])
+   if(next)next.focus()
+  }
+  row.insertCell().append(button)
+ })
+})
+function syncPair(){
+ const story=el('story').value
+ const current=el('pair'+selected+story)
+ if(current.getAttribute('aria-pressed')==='true')return
+ const old=el('matrix').querySelector('[aria-pressed=true]')
+ if(old)old.setAttribute('aria-pressed','false')
+ current.setAttribute('aria-pressed','true')
+ pairFocus(current)
+ el('pairTitle').textContent=selected+' '+catalog[selected].name+' · เล่าแบบ '+story+' '+catalog[story].name
+ el('pairIdea').textContent=pairIdeas[selected][codes.indexOf(story)]
+ el('pairMedia').textContent='สื่อที่ควรเตรียมสำหรับชุด '+selected+' • '+catalog[selected].footage
+}
+el('pairApply').onclick=()=>{
+ el('topic').focus({preventScroll:true})
+ el('editor').scrollIntoView({block:'start'})
+}
+function showPairs(){
+ if(location.hash==='#pairs'){
+  el('pairs').open=true
+  el('pairs').scrollIntoView({block:'start'})
+ }
+}
+window.addEventListener('hashchange',showPairs)
+function sync(){
+ syncPair()
+ el('choice').textContent='ชุด '+selected+'  /  '+catalog[selected].name
+ let lines=[]
+ for(const [key,label] of Object.entries(fields)){
+  const c=el(key).value;lines.push(label+' '+c)
+  el(key+'Desc').textContent=catalog[c][key]
+ }
+ const v=el('voice').value
+ el('prompt').value='$workshop-2 เลือก '+selected+' เรื่อง '+(el('topic').value.trim()||'[ใส่หัวข้อ]')+' ใช้'+lines.join(' · ')+' พากย์ไทยด้วย OmniVoice '+v+' ทำคลิป 60 วินาที ค้นแหล่งข้อมูลและฟุตเทจที่ใช้ได้ สร้างโปรเจกต์ใหม่ เรนเดอร์ด้วยโค้ดของแนวภาพ ตรวจเสียงและซับก่อนส่ง MP4'
+ el('notice').textContent='ขนาด '+(catalog[el('visual').value].aspect===16?'16:9 แนวนอน':'9:16 แนวตั้ง')
+}
+function setStyle(k,story=k){
+ selected=k
+ Object.keys(fields).forEach(key=>el(key).value=key==='story'?story:k)
+ for(let c of codes){let yes=c===k;el('card'+c).classList.toggle('selected',yes);el('select'+c).setAttribute('aria-pressed',yes);el('select'+c).textContent=(yes?'✓ เลือกแล้ว ':'ใช้ชุด ')+c}
+ el('voice').value=catalog[k].voice;changeAudio()
+}
+for(let k of codes){
+ const data=catalog[k],item=document.createElement('article');item.id='card'+k
+ item.innerHTML='<button class="cover" id="open'+k+'" aria-label="ดูคลิป '+k+' '+data.title+'"><img src="'+k+'.jpg" alt=""><span class="k" style="background:#'+data.color+'">'+k+'</span><span class="play">▶</span><span class="time">'+(data.aspect===16?'16:9':'9:16')+'　01:00</span></button><div class="details"><h2>'+data.name+'</h2><p>'+data.story+'</p></div><button class="select" id="select'+k+'"></button>'
+ el('tiles').append(item)
+ el('open'+k).onclick=()=>{preview=k;el('sample').pause();el('playTitle').textContent=k+' · '+data.title;el('visualInfo').textContent=data.visual+' • '+data.edit;el('file').href=el('clip').src='../samples/'+k+'.mp4';el('player').showModal();el('clip').play().catch(()=>{})}
+ el('select'+k).onclick=()=>{setStyle(k);el('editor').scrollIntoView({block:'start'})}
+}
+el('player').onclose=()=>{el('clip').pause();el('clip').removeAttribute('src');el('clip').load()}
+el('pick').onclick=()=>{el('player').close();setStyle(preview);el('editor').scrollIntoView()}
+el('close').onclick=()=>el('player').close()
+el('topic').oninput=sync;el('undo').onclick=()=>setStyle(selected)
+el('copy').onclick=async()=>{let t=el('prompt');try{await navigator.clipboard.writeText(t.value);el('notice').textContent='คัดลอกแล้ว วางในแชต Codex ได้เลย'}catch{t.focus();t.select();el('notice').textContent='เลือกข้อความให้แล้ว กด Ctrl+C หรือ ⌘C'}}
+setStyle('A')
+showPairs()
+</script>
+</body></html>

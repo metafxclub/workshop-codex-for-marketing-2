@@ -1,0 +1,418 @@
+{
+  "m08": {
+    "name": "คราม",
+    "sex": "ชาย",
+    "label": "ชายทุ้มลึก · เวรดึก",
+    "direction": "male, middle-aged, very low pitch",
+    "speed": 0.94,
+    "tracks": {
+      "normal": {
+        "file": "m08-normal.flac",
+        "text": "ผมเฝ้าตึกนี้มาสิบปี เพิ่งเคยเห็นลิฟต์ลงไปชั้นใต้ดิน"
+      }
+    }
+  },
+  "f07": {
+    "name": "ริน",
+    "sex": "หญิง",
+    "label": "หญิงเสียงใส · เล่าเรื่องลึกลับ",
+    "direction": "female, young adult, moderate pitch",
+    "speed": 0.91,
+    "tracks": {
+      "normal": {
+        "file": "f07-normal.flac",
+        "text": "คืนนั้นฉันนอนคนเดียว แต่ตอนเช้ากลับมีหมอนเปียกอยู่สองใบ"
+      }
+    }
+  },
+  "m09": {
+    "name": "ภู",
+    "sex": "ชาย",
+    "label": "ชายสุขุม · สารคดีธรรมชาติ",
+    "direction": "male, middle-aged, low pitch",
+    "speed": 0.99,
+    "tracks": {
+      "normal": {
+        "file": "m09-normal.flac",
+        "text": "ก่อนพระอาทิตย์ขึ้น ฝูงนกกระเรียนเริ่มออกเดินทางข้ามทะเลสาบ"
+      }
+    }
+  },
+  "f08": {
+    "name": "วาด",
+    "sex": "หญิง",
+    "label": "หญิงนุ่มชัด · สารคดีประวัติศาสตร์",
+    "direction": "female, middle-aged, moderate pitch",
+    "speed": 0.99,
+    "tracks": {
+      "normal": {
+        "file": "f08-normal.flac",
+        "text": "ใต้พื้นตลาดเก่า นักสำรวจพบแนวกำแพงที่ซ่อนอยู่มานาน"
+      }
+    }
+  },
+  "m10": {
+    "name": "นนท์",
+    "sex": "ชาย",
+    "label": "ชายหนุ่ม · ละครชีวิต",
+    "direction": "male, young adult, moderate pitch",
+    "speed": 1.04,
+    "tracks": {
+      "normal": {
+        "file": "m10-normal.flac",
+        "text": "ผมไม่ได้ลืมวันเกิดคุณนะ ผมแค่อยากให้คุณแปลกใจ"
+      }
+    }
+  },
+  "f09": {
+    "name": "พลอย",
+    "sex": "หญิง",
+    "label": "หญิงสดใส · บทสนทนา",
+    "direction": "female, young adult, high pitch",
+    "speed": 1.04,
+    "tracks": {
+      "normal": {
+        "file": "f09-normal.flac",
+        "text": "นี่แอบมาจัดงานให้ฉันตั้งแต่เมื่อไหร่ ทำไมไม่บอกกันเลย"
+      }
+    }
+  },
+  "m01": {
+    "name": "ปั้น",
+    "sex": "ชาย",
+    "label": "เด็กช่างสงสัย",
+    "direction": "male, child, high pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m01-normal.flac",
+        "text": "มาดูนี่สิ มีรอยเท้าเล็ก ๆ บนพื้นทรายด้วย"
+      },
+      "fear": {
+        "file": "m01-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m01-whisper.flac",
+        "text": "มาดูนี่สิ มีรอยเท้าเล็ก ๆ บนพื้นทรายด้วย"
+      }
+    }
+  },
+  "m02": {
+    "name": "โอม",
+    "sex": "ชาย",
+    "label": "ชายหนุ่มพากย์กีฬา",
+    "direction": "male, young adult, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m02-normal.flac",
+        "text": "บอลมาแล้ว เขายิงเต็มข้อ ลูกเข้าประตูไปเลย!"
+      },
+      "fear": {
+        "file": "m02-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m02-whisper.flac",
+        "text": "บอลมาแล้ว เขายิงเต็มข้อ ลูกเข้าประตูไปเลย!"
+      }
+    }
+  },
+  "m03": {
+    "name": "เขต",
+    "sex": "ชาย",
+    "label": "ชายวัยทำงานอ่านข่าว",
+    "direction": "male, middle-aged, moderate pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m03-normal.flac",
+        "text": "เช้าวันนี้ หลายพื้นที่มีฝนตกหนัก ขอให้เผื่อเวลาเดินทาง"
+      },
+      "fear": {
+        "file": "m03-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m03-whisper.flac",
+        "text": "เช้าวันนี้ หลายพื้นที่มีฝนตกหนัก ขอให้เผื่อเวลาเดินทาง"
+      }
+    }
+  },
+  "m04": {
+    "name": "ลุงมั่น",
+    "sex": "ชาย",
+    "label": "ชายสูงวัยเล่าเรื่องผี",
+    "direction": "male, elderly, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m04-normal.flac",
+        "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+      },
+      "fear": {
+        "file": "m04-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m04-whisper.flac",
+        "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+      }
+    }
+  },
+  "m05": {
+    "name": "ต้น",
+    "sex": "ชาย",
+    "label": "เสียงเล่าสารคดี",
+    "direction": "male, young adult, moderate pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m05-normal.flac",
+        "text": "รู้ไหม ทำไมปลาหมึกถึงเปลี่ยนสีได้ในพริบตา"
+      },
+      "fear": {
+        "file": "m05-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m05-whisper.flac",
+        "text": "รู้ไหม ทำไมปลาหมึกถึงเปลี่ยนสีได้ในพริบตา"
+      }
+    }
+  },
+  "m06": {
+    "name": "อุ่น",
+    "sex": "ชาย",
+    "label": "ชายหนุ่มเสียงนุ่มอบอุ่น",
+    "direction": "male, young adult, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m06-normal.flac",
+        "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+      },
+      "fear": {
+        "file": "m06-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m06-whisper.flac",
+        "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+      }
+    }
+  },
+  "m07": {
+    "name": "นที",
+    "sex": "ชาย",
+    "label": "ชายหนุ่มเสียงทุ้มมั่นใจ",
+    "direction": "male, young adult, moderate pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "m07-normal.flac",
+        "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+      },
+      "fear": {
+        "file": "m07-fear.flac",
+        "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "m07-whisper.flac",
+        "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+      }
+    }
+  },
+  "f01": {
+    "name": "ขิม",
+    "sex": "หญิง",
+    "label": "เด็กหญิงนักประดิษฐ์",
+    "direction": "female, child, high pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f01-normal.flac",
+        "text": "เรามาทำกล้องสำรวจจากกล่องกระดาษกันเถอะ"
+      },
+      "fear": {
+        "file": "f01-fear.flac",
+        "text": "หนูลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f01-whisper.flac",
+        "text": "เรามาทำกล้องสำรวจจากกล่องกระดาษกันเถอะ"
+      }
+    }
+  },
+  "f02": {
+    "name": "แพร",
+    "sex": "หญิง",
+    "label": "หญิงสาวเสียงเย็น",
+    "direction": "female, young adult, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f02-normal.flac",
+        "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+      },
+      "fear": {
+        "file": "f02-fear.flac",
+        "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f02-whisper.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  },
+  "f03": {
+    "name": "จูน",
+    "sex": "หญิง",
+    "label": "หญิงวัยผู้ใหญ่คุยพอดแคสต์",
+    "direction": "female, young adult, moderate pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f03-normal.flac",
+        "text": "วันนี้เรามาคุยกันว่า ทำไมการพักถึงสำคัญพอ ๆ กับการทำงาน"
+      },
+      "fear": {
+        "file": "f03-fear.flac",
+        "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f03-whisper.flac",
+        "text": "วันนี้เรามาคุยกันว่า ทำไมการพักถึงสำคัญพอ ๆ กับการทำงาน"
+      }
+    }
+  },
+  "f04": {
+    "name": "พิม",
+    "sex": "หญิง",
+    "label": "หญิงวัยกลางคนเสียงชัด",
+    "direction": "female, middle-aged, moderate pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f04-normal.flac",
+        "text": "วันนี้อากาศเย็นลง คาดว่าจะมีหมอกในช่วงเช้า"
+      },
+      "fear": {
+        "file": "f04-fear.flac",
+        "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f04-whisper.flac",
+        "text": "วันนี้อากาศเย็นลง คาดว่าจะมีหมอกในช่วงเช้า"
+      }
+    }
+  },
+  "f05": {
+    "name": "ยายบัว",
+    "sex": "หญิง",
+    "label": "หญิงสูงวัยเสียงอ่อนโยน",
+    "direction": "female, elderly, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f05-normal.flac",
+        "text": "หลับตาช้า ๆ ... ปล่อยให้เสียงฝนพาเราไปพักผ่อน"
+      },
+      "fear": {
+        "file": "f05-fear.flac",
+        "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f05-whisper.flac",
+        "text": "หลับตาช้า ๆ ... ปล่อยให้เสียงฝนพาเราไปพักผ่อน"
+      }
+    }
+  },
+  "f06": {
+    "name": "เดือน",
+    "sex": "หญิง",
+    "label": "หญิงเสียงลึกเย็น",
+    "direction": "female, middle-aged, low pitch",
+    "speed": 1,
+    "tracks": {
+      "normal": {
+        "file": "f06-normal.flac",
+        "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+      },
+      "fear": {
+        "file": "f06-fear.flac",
+        "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+      },
+      "whisper": {
+        "file": "f06-whisper.flac",
+        "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+      }
+    }
+  },
+  "a01": {
+    "name": "ต้นแบบ อัตโนมัติ",
+    "label": "ต้นแบบ อัตโนมัติ",
+    "sex": "ต้นแบบ",
+    "speed": 1,
+    "direction": "",
+    "tracks": {
+      "normal": {
+        "file": "a01.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  },
+  "a02": {
+    "name": "ต้นแบบ ชายหนุ่ม",
+    "label": "ต้นแบบ ชายหนุ่ม",
+    "sex": "ต้นแบบ",
+    "speed": 1,
+    "direction": "male, young adult, low pitch",
+    "tracks": {
+      "normal": {
+        "file": "a02.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  },
+  "a03": {
+    "name": "ต้นแบบ หญิงวัยทำงาน",
+    "label": "ต้นแบบ หญิงวัยทำงาน",
+    "sex": "ต้นแบบ",
+    "speed": 1,
+    "direction": "female, young adult, moderate pitch",
+    "tracks": {
+      "normal": {
+        "file": "a03.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  },
+  "a04": {
+    "name": "ต้นแบบ ชายสูงวัย",
+    "label": "ต้นแบบ ชายสูงวัย",
+    "sex": "ต้นแบบ",
+    "speed": 1,
+    "direction": "male, elderly, low pitch",
+    "tracks": {
+      "normal": {
+        "file": "a04.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  },
+  "a05": {
+    "name": "ต้นแบบ หญิงกระซิบ",
+    "label": "ต้นแบบ หญิงกระซิบ",
+    "sex": "ต้นแบบ",
+    "speed": 1,
+    "direction": "female, young adult, low pitch, whisper",
+    "tracks": {
+      "normal": {
+        "file": "f02-whisper.flac",
+        "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+      }
+    }
+  }
+}

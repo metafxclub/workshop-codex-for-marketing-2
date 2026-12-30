@@ -1,0 +1,21 @@
+{
+  "name": "workshop-codex-for-marketing-2",
+  "version": "1.1.0",
+  "description": "เลือกวิธีเล่า ภาพ ฟุตเทจและจังหวะตัดของสารคดีไทย พร้อมเสียง OmniVoice",
+  "author": {
+    "name": "Metafxclub"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Workshop Codex for Marketing - 2",
+    "shortDescription": "ทำสารคดีภาษาไทย 8 แนวในเครื่องด้วย OmniVoice",
+    "longDescription": "เลือก A ถึง H หรือผสมบท ภาพและฟุตเทจ สำรวจตัวอย่างหนึ่งนาที วางแผน พากย์และเรนเดอร์จากวัตถุดิบจริง",
+    "category": "Productivity",
+    "brandColor": "#137B72",
+    "defaultPrompt": [
+      "เปิดเมนูสารคดี A–H พร้อมตัวอย่างภาพและเสียง",
+      "ทำคลิป B เรื่องเวลาบนดวงจันทร์",
+      "เลือก H ใช้วิธีเล่า C และฟุตเทจ G"
+    ]
+  }
+}

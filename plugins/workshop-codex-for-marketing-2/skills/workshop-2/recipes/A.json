@@ -1,0 +1,372 @@
+{
+  "title": "รินหมอก แก้วแรกที่ต้องเริ่มใหม่",
+  "duration": 60,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": [
+    {
+      "duration": 5,
+      "headline": "แก้วแรกถูกส่งคืน",
+      "phase": "รินหมอก  ·  แบรนด์สมมติ",
+      "caption": "แก้วแรกที่ลูกค้าคืนมา ทำให้โรงคั่วรินหมอกต้องเริ่มใหม่",
+      "clips": [
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 9,
+          "duration": 1.4,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 29,
+          "duration": 1.2,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 10,
+          "duration": 2.4,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0",
+          "transition": "dip"
+        }
+      ],
+      "label": "ปัญหาที่ลูกค้าสัมผัสได้"
+    },
+    {
+      "duration": 5,
+      "headline": "อยากให้จำกลิ่นได้",
+      "phase": "ความตั้งใจของร้าน",
+      "caption": "ร้านเล็กเล็กแห่งนี้ตั้งใจให้คนจำกลิ่นกาแฟได้ตั้งแต่เปิดถุง",
+      "clips": [
+        {
+          "src": "assets/coffee-beans.jpg",
+          "start": 0,
+          "duration": 1.8,
+          "grade": "warm",
+          "credit": "Pen Waggener · CC BY 2.0",
+          "fit": "cover",
+          "focus": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 22,
+          "duration": 1.55,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 16,
+          "duration": 1.65,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "ตั้งต้นจากสิ่งที่อยากให้คนจำ"
+    },
+    {
+      "duration": 5,
+      "headline": "กลิ่นหายไปในรสขม",
+      "phase": "ผลลัพธ์ของแก้วแรก",
+      "caption": "แต่พอชงจริง กลิ่นหอมที่หวังไว้กลับจมหายไปในรสขม",
+      "clips": [
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 5,
+          "duration": 1.65,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 17,
+          "duration": 1.65,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 31,
+          "duration": 1.7,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0",
+          "transition": "dip"
+        }
+      ],
+      "label": "กลับไปดูขั้นตอนจริง"
+    },
+    {
+      "duration": 5,
+      "headline": "กลับไปที่โต๊ะคั่ว",
+      "phase": "ย้อนดูขั้นตอน",
+      "caption": "ทีมจึงกลับไปที่โต๊ะคั่ว แล้วลองชิมกาแฟตัวเดิมทีละรอบ",
+      "clips": [
+        {
+          "src": "assets/coffee-roast.webm",
+          "start": 9,
+          "duration": 2,
+          "grade": "mono",
+          "credit": "ภาพคั่วในเอธิโอเปีย · A. Savin / FAL"
+        },
+        {
+          "src": "assets/coffee-roast.webm",
+          "start": 26,
+          "duration": 1.4,
+          "grade": "mono",
+          "credit": "ภาพคั่วในเอธิโอเปีย · A. Savin / FAL"
+        },
+        {
+          "src": "assets/coffee-beans.jpg",
+          "start": 0,
+          "duration": 1.6,
+          "grade": "mono",
+          "credit": "Pen Waggener · CC BY 2.0",
+          "fit": "cover"
+        }
+      ],
+      "label": "ชิมกาแฟตัวเดิมหลายรอบ"
+    },
+    {
+      "duration": 5,
+      "headline": "ลดระดับการคั่ว",
+      "phase": "ปรับทีละตัวแปร",
+      "caption": "พวกเขาลองลดระดับการคั่ว เพื่อให้รสของเมล็ดเด่นขึ้น",
+      "clips": [
+        {
+          "src": "assets/coffee-roast.webm",
+          "start": 39,
+          "duration": 2.1,
+          "grade": "mono",
+          "credit": "ภาพคั่วในเอธิโอเปีย · A. Savin / FAL"
+        },
+        {
+          "src": "assets/coffee-roast.webm",
+          "start": 51,
+          "duration": 1.5,
+          "grade": "mono",
+          "credit": "ภาพคั่วในเอธิโอเปีย · A. Savin / FAL"
+        },
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 1.7,
+          "duration": 1.4,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "ตัวแปรแรก  ·  ระดับการคั่ว"
+    },
+    {
+      "duration": 5,
+      "headline": "จดน้ำหนักและเวลา",
+      "phase": "เก็บข้อมูลให้ทำซ้ำได้",
+      "caption": "จากนั้นจดน้ำหนักเมล็ดและเวลาที่ใช้ชงลงในสมุดเล่มเดียว",
+      "clips": [
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 3,
+          "duration": 1.75,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 11,
+          "duration": 1.55,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 9,
+          "duration": 1.7,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "น้ำหนักเมล็ด  ·  เวลาชง"
+    },
+    {
+      "duration": 5,
+      "headline": "เปลี่ยนทีละอย่าง",
+      "phase": "พบจุดที่ต้องแก้",
+      "caption": "พอเปลี่ยนตัวแปรทีละอย่าง ก็เริ่มรู้ว่ากลิ่นหายไปตอนไหน",
+      "clips": [
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 1.6,
+          "duration": 1.55,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 20,
+          "duration": 1.35,
+          "grade": "mono",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 30,
+          "duration": 2.1,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0",
+          "transition": "flash"
+        }
+      ],
+      "label": "ลองชงอีกครั้งด้วยสูตรใหม่"
+    },
+    {
+      "duration": 5,
+      "headline": "กลับมาได้กลิ่น",
+      "phase": "เปิดตัวสูตรที่เลือก",
+      "caption": "สูตรที่เลือกให้กลิ่นหอมอ่อนอ่อน และจบด้วยรสที่นุ่มกว่าเดิม",
+      "clips": [
+        {
+          "src": "assets/brand-bag.jpg",
+          "start": 0,
+          "duration": 2.7,
+          "grade": "warm",
+          "credit": "ภาพบรรจุภัณฑ์สมมติ · สร้างสำหรับเวิร์กช็อป",
+          "fit": "cover",
+          "focus": [
+            0.53,
+            0.42
+          ],
+          "transition": "flash"
+        },
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 33,
+          "duration": 2.3,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "รินหมอก  ·  กาแฟคั่วกลาง"
+    },
+    {
+      "duration": 5,
+      "headline": "สูตรชงอยู่ข้างถุง",
+      "phase": "ให้ลูกค้าลองเทียบ",
+      "caption": "รินหมอกจึงพิมพ์วิธีชงสั้นสั้นไว้ข้างถุง ให้ลูกค้าลองเทียบเอง",
+      "clips": [
+        {
+          "src": "assets/brand-bag.jpg",
+          "start": 0,
+          "duration": 2.65,
+          "grade": "warm",
+          "credit": "ภาพบรรจุภัณฑ์สมมติ · สร้างสำหรับเวิร์กช็อป",
+          "fit": "cover",
+          "focus": [
+            0.48,
+            0.53
+          ]
+        },
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 12.2,
+          "duration": 2.35,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "ทำให้คนลองด้วยตัวเองได้"
+    },
+    {
+      "duration": 5,
+      "headline": "ย้อนดูได้ทุกขั้น",
+      "phase": "สิ่งที่ร้านเปลี่ยนจริง",
+      "caption": "ครั้งนี้แก้วเดิมเปลี่ยนไป เพราะทุกขั้นตอนย้อนกลับมาตรวจได้",
+      "clips": [
+        {
+          "src": "assets/coffee-grind.webm",
+          "start": 5,
+          "duration": 1.5,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/coffee-roast.webm",
+          "start": 19,
+          "duration": 1.35,
+          "grade": "warm",
+          "credit": "ภาพคั่วในเอธิโอเปีย · A. Savin / FAL"
+        },
+        {
+          "src": "assets/coffee-process.webm",
+          "start": 36,
+          "duration": 2.15,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        }
+      ],
+      "label": "ชั่ง  ·  จับเวลา  ·  ชิม"
+    },
+    {
+      "duration": 5,
+      "headline": "เรื่องของรินหมอก",
+      "phase": "ตัวอย่างแบรนด์สมมติ",
+      "caption": "เรื่องของรินหมอกเป็นตัวอย่างสมมติ วิธีเล่าใช้กับแบรนด์คุณได้",
+      "clips": [
+        {
+          "src": "assets/coffee-beans.jpg",
+          "start": 0,
+          "duration": 1.85,
+          "grade": "warm",
+          "credit": "Pen Waggener · CC BY 2.0",
+          "fit": "cover"
+        },
+        {
+          "src": "assets/brand-bag.jpg",
+          "start": 0,
+          "duration": 3.15,
+          "grade": "warm",
+          "credit": "ภาพบรรจุภัณฑ์สมมติ · สร้างสำหรับเวิร์กช็อป",
+          "fit": "cover",
+          "focus": [
+            0.54,
+            0.49
+          ]
+        }
+      ],
+      "label": "ใช้ภาพประกอบจากหลายแหล่ง"
+    },
+    {
+      "duration": 5,
+      "headline": "ลูกค้าจะจำอะไร",
+      "phase": "คำถามสำหรับแบรนด์คุณ",
+      "caption": "ถ้าเป็นแบรนด์ของคุณ ลูกค้าจะจำรายละเอียดเล็กเล็กข้อไหน",
+      "clips": [
+        {
+          "src": "assets/coffee-macro.webm",
+          "start": 35,
+          "duration": 1.9,
+          "grade": "warm",
+          "credit": "Scott Schiller · CC BY 2.0"
+        },
+        {
+          "src": "assets/brand-bag.jpg",
+          "start": 0,
+          "duration": 3.1,
+          "grade": "warm",
+          "credit": "ภาพบรรจุภัณฑ์สมมติ · สร้างสำหรับเวิร์กช็อป",
+          "fit": "cover",
+          "focus": [
+            0.5,
+            0.46
+          ]
+        }
+      ],
+      "label": "เลือกหนึ่งรายละเอียดที่เล่าได้จากของจริง"
+    }
+  ]
+}

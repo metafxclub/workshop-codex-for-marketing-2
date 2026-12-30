@@ -1,0 +1,154 @@
+[
+  {
+    "style": "A",
+    "sha256": "cf9c93dd73d0c8eced771758578ea5526110041d13199a5499f0c714438f7856",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "lufs": -16.09,
+    "peak": -1.74,
+    "frames": 1800,
+    "subtitles": 12,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "B",
+    "sha256": "defc833a5435acb6b76283a678dea08845e29adb1fc519f2cf7c2047c7189177",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "lufs": -16.07,
+    "peak": -1.99,
+    "frames": 1800,
+    "subtitles": 12,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "C",
+    "sha256": "ef2b60a496e1b06499ee212059556a5dec628c685e8c1f4361be2972497d67cc",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "lufs": -16.13,
+    "peak": -1.88,
+    "frames": 1800,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "D",
+    "sha256": "2f8ef14e5905b7933ea577185e147e2e3ab8d548a98f3d80f3cc6ac02c692380",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "lufs": -16.01,
+    "peak": -2.62,
+    "frames": 1800,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "E",
+    "sha256": "524a84eab2bf1cc83f7508c6a32b15cdfab0f28e4915a568e75d1eb4137c34d9",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "lufs": -16.08,
+    "peak": -1.99,
+    "frames": 1800,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "F",
+    "sha256": "8b16e8b1e4ef1fb562e3130683f73d7f933b642e61ba86ae9799325c3a8def44",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "lufs": -16.01,
+    "peak": -2.02,
+    "frames": 1800,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "G",
+    "sha256": "60dcc7d0b1f1358aca11a0a675c0a7896a1582859f4a6e297597a7532b8779f2",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "30/1",
+    "lufs": -16.09,
+    "peak": -1.93,
+    "frames": 1800,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  },
+  {
+    "style": "H",
+    "sha256": "7927fd90c74a282c195d613aae39d09867f758d2647e61553317b0918a34728b",
+    "duration": [
+      "60.000000",
+      "60.000000"
+    ],
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": "24/1",
+    "lufs": -16.01,
+    "peak": -2.34,
+    "frames": 1440,
+    "subtitles": 10,
+    "audio": "OmniVoice / AAC 48000 Hz",
+    "codec": "H.264"
+  }
+]

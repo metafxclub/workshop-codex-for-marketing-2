@@ -1,0 +1,422 @@
+[
+  {
+    "voice": "m01",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m01-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m01",
+    "edition": 4,
+    "role": "laugh",
+    "file": "m01-r4-laugh.flac",
+    "text": "เจอแล้ว! มาดูนี่สิ"
+  },
+  {
+    "voice": "m01",
+    "edition": 4,
+    "role": "whisper-hq",
+    "file": "m01-r4-whisper-hq.flac",
+    "text": "มาดูนี่สิ มีรอยเท้าเล็ก ๆ บนพื้นทรายด้วย"
+  },
+  {
+    "voice": "m01",
+    "edition": 4,
+    "role": "whisper",
+    "file": "m01-r4-whisper.flac",
+    "text": "มาดูนี่สิ มีรอยเท้าเล็ก ๆ บนพื้นทรายด้วย"
+  },
+  {
+    "voice": "m02",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m02-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m02",
+    "edition": 4,
+    "role": "laugh",
+    "file": "m02-r4-laugh.flac",
+    "text": "โอ้โห ลุ้นจนตัวเกร็งเลย"
+  },
+  {
+    "voice": "m02",
+    "edition": 4,
+    "role": "whisper-alt",
+    "file": "m02-r4-whisper-alt.flac",
+    "text": "บอลมาแล้ว เขายิงเต็มข้อ ลูกเข้าประตูไปเลย!"
+  },
+  {
+    "voice": "m02",
+    "edition": 4,
+    "role": "whisper",
+    "file": "m02-r4-whisper.flac",
+    "text": "บอลมาแล้ว เขายิงเต็มข้อ ลูกเข้าประตูไปเลย!"
+  },
+  {
+    "voice": "m03",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m03-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m04",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m04-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m04",
+    "edition": 4,
+    "role": "whisper-hq",
+    "file": "m04-r4-whisper-hq.flac",
+    "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+  },
+  {
+    "voice": "m05",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m05-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m06",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m06-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m06",
+    "edition": 4,
+    "role": "whisper-hq",
+    "file": "m06-r4-whisper-hq.flac",
+    "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+  },
+  {
+    "voice": "m07",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "m07-r4-fear-native.flac",
+    "text": "ผมลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "m07",
+    "edition": 4,
+    "role": "whisper",
+    "file": "m07-r4-whisper.flac",
+    "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+  },
+  {
+    "voice": "f01",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f01-r4-fear-native.flac",
+    "text": "หนูลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f01",
+    "edition": 4,
+    "role": "laugh",
+    "file": "f01-r4-laugh.flac",
+    "text": "เจอแล้ว! อยู่ตรงนี้เอง"
+  },
+  {
+    "voice": "f01",
+    "edition": 4,
+    "role": "whisper-hq",
+    "file": "f01-r4-whisper-hq.flac",
+    "text": "เรามาทำกล้องสำรวจจากกล่องกระดาษกันเถอะ"
+  },
+  {
+    "voice": "f01",
+    "edition": 4,
+    "role": "whisper",
+    "file": "f01-r4-whisper.flac",
+    "text": "เรามาทำกล้องสำรวจจากกล่องกระดาษกันเถอะ"
+  },
+  {
+    "voice": "f02",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f02-r4-fear-native.flac",
+    "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f02",
+    "edition": 4,
+    "role": "whisper",
+    "file": "f02-r4-whisper.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f02",
+    "edition": 4,
+    "role": "whisper",
+    "file": "f02-r4-whisper-49.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f03",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f03-r4-fear-native.flac",
+    "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f03",
+    "edition": 4,
+    "role": "laugh",
+    "file": "f03-r4-laugh.flac",
+    "text": "อันนี้ต้องเล่าต่อแล้ว"
+  },
+  {
+    "voice": "f04",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f04-r4-fear-native.flac",
+    "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f05",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f05-r4-fear-native.flac",
+    "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f06",
+    "edition": 4,
+    "role": "fear-native",
+    "file": "f06-r4-fear-native.flac",
+    "text": "ฉันลุกขึ้นทันใด... เฮ้ย! ใครอยู่ตรงนั้น?! อย่า... อย่าเข้ามานะ!"
+  },
+  {
+    "voice": "f06",
+    "edition": 4,
+    "role": "whisper",
+    "file": "f06-r4-whisper.flac",
+    "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+  },
+  {
+    "voice": "m01",
+    "edition": 3,
+    "role": "m01-anchor",
+    "file": "m01-r3-m01-anchor.flac",
+    "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+  },
+  {
+    "voice": "m01",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "m01-r3-whisper-before.flac",
+    "text": "มาดูนี่สิ มีรอยเท้าเล็ก ๆ บนพื้นทรายด้วย"
+  },
+  {
+    "voice": "m02",
+    "edition": 3,
+    "role": "m02-anchor",
+    "file": "m02-r3-m02-anchor.flac",
+    "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+  },
+  {
+    "voice": "m02",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "m02-r3-whisper-before.flac",
+    "text": "บอลมาแล้ว เขายิงเต็มข้อ ลูกเข้าประตูไปเลย!"
+  },
+  {
+    "voice": "m03",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "m03-r3-whisper-before.flac",
+    "text": "เช้าวันนี้ หลายพื้นที่มีฝนตกหนัก ขอให้เผื่อเวลาเดินทาง"
+  },
+  {
+    "voice": "m04",
+    "edition": 3,
+    "role": "normal-eq",
+    "file": "m04-r3-normal-eq.flac",
+    "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+  },
+  {
+    "voice": "m04",
+    "edition": 3,
+    "role": "normal-hq",
+    "file": "m04-r3-normal-hq.flac",
+    "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+  },
+  {
+    "voice": "m04",
+    "edition": 3,
+    "role": "normal",
+    "file": "m04-r3-normal.flac",
+    "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+  },
+  {
+    "voice": "m04",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "m04-r3-whisper-before.flac",
+    "text": "ตอนตีสอง มีเสียงเคาะหน้าต่าง... ทั้งที่ห้องนั้นอยู่ชั้นสาม"
+  },
+  {
+    "voice": "m05",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "m05-r3-whisper-before.flac",
+    "text": "รู้ไหม ทำไมปลาหมึกถึงเปลี่ยนสีได้ในพริบตา"
+  },
+  {
+    "voice": "m06",
+    "edition": 3,
+    "role": "normal-eq",
+    "file": "m06-r3-normal-eq.flac",
+    "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+  },
+  {
+    "voice": "m06",
+    "edition": 3,
+    "role": "normal-hq",
+    "file": "m06-r3-normal-hq.flac",
+    "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+  },
+  {
+    "voice": "m06",
+    "edition": 3,
+    "role": "normal",
+    "file": "m06-r3-normal.flac",
+    "text": "ค่อย ๆ คิดนะ เดี๋ยวเราหาทางออกด้วยกัน"
+  },
+  {
+    "voice": "m07",
+    "edition": 3,
+    "role": "normal-eq",
+    "file": "m07-r3-normal-eq.flac",
+    "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+  },
+  {
+    "voice": "m07",
+    "edition": 3,
+    "role": "normal-hq",
+    "file": "m07-r3-normal-hq.flac",
+    "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+  },
+  {
+    "voice": "m07",
+    "edition": 3,
+    "role": "normal",
+    "file": "m07-r3-normal.flac",
+    "text": "ใจเย็น ๆ ฟังผมก่อน เรามาดูเรื่องนี้กันให้ชัด"
+  },
+  {
+    "voice": "f01",
+    "edition": 3,
+    "role": "f01-anchor",
+    "file": "f01-r3-f01-anchor.flac",
+    "text": "กล้องสำรวจเคลื่อนผ่านพื้นทราย"
+  },
+  {
+    "voice": "f01",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "f01-r3-whisper-before.flac",
+    "text": "เรามาทำกล้องสำรวจจากกล่องกระดาษกันเถอะ"
+  },
+  {
+    "voice": "f02",
+    "edition": 3,
+    "role": "normal-eq",
+    "file": "f02-r3-normal-eq.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f02",
+    "edition": 3,
+    "role": "normal-hq",
+    "file": "f02-r3-normal-hq.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f02",
+    "edition": 3,
+    "role": "normal",
+    "file": "f02-r3-normal.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f02",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "f02-r3-whisper-before.flac",
+    "text": "พอปิดไฟ... ฉันได้ยินเสียงคนเรียกชื่อจากใต้เตียง"
+  },
+  {
+    "voice": "f03",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "f03-r3-whisper-before.flac",
+    "text": "วันนี้เรามาคุยกันว่า ทำไมการพักถึงสำคัญพอ ๆ กับการทำงาน"
+  },
+  {
+    "voice": "f04",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "f04-r3-whisper-before.flac",
+    "text": "วันนี้อากาศเย็นลง คาดว่าจะมีหมอกในช่วงเช้า"
+  },
+  {
+    "voice": "f05",
+    "edition": 3,
+    "role": "whisper-before",
+    "file": "f05-r3-whisper-before.flac",
+    "text": "หลับตาช้า ๆ ... ปล่อยให้เสียงฝนพาเราไปพักผ่อน"
+  },
+  {
+    "voice": "f06",
+    "edition": 3,
+    "role": "normal-eq",
+    "file": "f06-r3-normal-eq.flac",
+    "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+  },
+  {
+    "voice": "f06",
+    "edition": 3,
+    "role": "normal-hq",
+    "file": "f06-r3-normal-hq.flac",
+    "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+  },
+  {
+    "voice": "f06",
+    "edition": 3,
+    "role": "normal-native",
+    "file": "f06-r3-normal-native.flac",
+    "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+  },
+  {
+    "voice": "f06",
+    "edition": 3,
+    "role": "normal",
+    "file": "f06-r3-normal.flac",
+    "text": "บางครั้ง ความเงียบก็มีเรื่องเล่าของมันเอง"
+  },
+  {
+    "voice": "m08",
+    "edition": 5,
+    "role": "normal",
+    "file": "m08-studio.flac",
+    "text": "ผมเฝ้าตึกนี้มาสิบปี เพิ่งเคยเห็นลิฟต์ลงไปชั้นใต้ดิน"
+  },
+  {
+    "voice": "f07",
+    "edition": 5,
+    "role": "normal",
+    "file": "f07-studio.flac",
+    "text": "คืนนั้นฉันนอนคนเดียว แต่ตอนเช้ากลับมีหมอนเปียกอยู่สองใบ"
+  }
+]

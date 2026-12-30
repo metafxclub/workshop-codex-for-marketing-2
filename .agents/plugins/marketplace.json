@@ -1,0 +1,20 @@
+{
+  "name": "metafxclub-workshop-2",
+  "interface": {
+    "displayName": "Metafxclub Documentary Workshop"
+  },
+  "plugins": [
+    {
+      "name": "workshop-codex-for-marketing-2",
+      "source": {
+        "source": "local",
+        "path": "./plugins/workshop-codex-for-marketing-2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

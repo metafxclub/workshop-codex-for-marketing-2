@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+runtime.json
+.env*
+.private/
+.workshop-marketing-2/
+projects/
+.venv/
+.DS_Store

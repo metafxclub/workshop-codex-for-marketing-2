@@ -1,0 +1,112 @@
+{
+  "series": "L U N A R",
+  "title": "ทำไมดวงจันทร์หันด้านเดิมให้เรา",
+  "profile": "G",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 60,
+  "scenes": [
+    {
+      "duration": 6,
+      "caption": "คืนนี้ ลองเลือกหลุมสักหลุมบนดวงจันทร์ แล้วจำตำแหน่งเอาไว้",
+      "headline": "จำหลุมนี้ไว้",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 8,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 0.55,
+      "zoom": 1.06
+    },
+    {
+      "duration": 6,
+      "caption": "อีกหนึ่งเดือน ลองกลับมาดู คุณจะพบว่ามันยังอยู่ใกล้จุดเดิม",
+      "headline": "อีกหนึ่งเดือนต่อมา",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 31.6,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.48,
+      "speed": 0.8,
+      "zoom": 1.28
+    },
+    {
+      "duration": 6,
+      "caption": "หลายคนเลยคิดว่า ดวงจันทร์ไม่เคยหมุนรอบตัวเองเลย",
+      "headline": "ดวงจันทร์ไม่หมุนจริงหรือ",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 56,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 1.5,
+      "zoom": 1.06
+    },
+    {
+      "duration": 6,
+      "caption": "แต่ลองนึกภาพว่า เรากำลังเดินวนรอบเก้าอี้หนึ่งตัว",
+      "headline": "ลองเดินรอบเก้าอี้",
+      "graphic": "orbit",
+      "angle": 0,
+      "credit": "ภาพอธิบาย  •  มุมมองจากด้านบน"
+    },
+    {
+      "duration": 6,
+      "caption": "ถ้าต้องหันหน้าเข้าหาเก้าอี้ตลอด เราก็ต้องค่อยค่อยหมุนตัว",
+      "headline": "หันหน้าเข้าหาจุดเดิม",
+      "graphic": "orbit",
+      "angle": 120,
+      "credit": "ภาพอธิบาย  •  มุมมองจากด้านบน"
+    },
+    {
+      "duration": 6,
+      "caption": "เมื่อเดินครบหนึ่งรอบ ตัวเราก็หมุนไปครบหนึ่งรอบพอดี",
+      "headline": "หนึ่งรอบพอดี",
+      "graphic": "orbit",
+      "angle": 240,
+      "credit": "ภาพอธิบาย  •  มุมมองจากด้านบน"
+    },
+    {
+      "duration": 6,
+      "caption": "ดวงจันทร์ก็เช่นกัน แต่มีรายละเอียดเล็กน้อยที่ต่างออกไป",
+      "headline": "หมุนหนึ่งรอบเท่ากับโคจรหนึ่งรอบ",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 85,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 2.2,
+      "zoom": 1.06
+    },
+    {
+      "duration": 6,
+      "caption": "วงโคจรของมันเป็นวงรี ความเร็วในการโคจรจึงเปลี่ยนไป",
+      "headline": "วงโคจรเป็นวงรี",
+      "src": "assets/phases_2025_fancy_720p30.mp4",
+      "startAt": 123,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 1.25,
+      "zoom": 1
+    },
+    {
+      "duration": 6,
+      "caption": "เราจึงเห็นมันส่ายนิดหน่อย และมองเลยไปถึงขอบอีกด้านได้บ้าง",
+      "headline": "ส่ายเล็กน้อย",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 166,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 2.6,
+      "zoom": 1.06
+    },
+    {
+      "duration": 6,
+      "caption": "ลองกลับไปมองหลุมเดิมอีกที คราวนี้ สังเกตตรงขอบดวงจันทร์นะครับ",
+      "headline": "ลองมองที่ขอบอีกครั้ง",
+      "src": "assets/phases_2025_plain_720p30.mp4",
+      "startAt": 218,
+      "credit": "NASA SVS  /  Ernie Wright   •   LRO",
+      "focus": 0.5,
+      "speed": 1.45,
+      "zoom": 1.35
+    }
+  ]
+}
